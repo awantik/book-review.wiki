@@ -11,7 +11,8 @@ Start Date: 28th July
   2. Skill (how to)
   3. Desire (want to)
 * Balance between production & production capability
-
+***Be Proactive***
+* Between stimulus & response is our greatest power - freedom to choose. 
 
 
 
