@@ -18,7 +18,9 @@ Start Date: 28th July
 * Reactive people are driven by feelings, by circumstances, by conditions, by the environment. Proactive people are driven by values.
 * Value based choice & response.
 * Love is a verb.  
-* Success is independent of circumstances 
+* Success is independent of circumstances but the response to those circumstances. Situations can be improved by working on one thing - me.
+* It is important to admit & correct our mistake so that they may have no more power over next moment & we are empowered again.
+* By making & keeping promises, little by little our honor becomes great again. 
 
 
 
